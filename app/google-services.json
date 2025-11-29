@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "938387173888",
+    "project_id": "transferss",
+    "storage_bucket": "transferss.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:938387173888:android:e917d427204edb6fd3dee5",
+        "android_client_info": {
+          "package_name": "com.example.transfers"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBOjr_2lmbsg8vpObd1NLFPvOBDFSamo7A"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
